@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Chat App</title>
+  <style>
+    body { font-family: Arial, sans-serif; background:#1e1e1e; color:#fff; }
+    #chat { max-width:600px; margin:30px auto; background:#2e2e2e; padding:20px; border-radius:8px; }
+    #messages { list-style-type: none; margin: 0; padding: 0; height: 300px; overflow-y: scroll; border: 1px solid #444; border-radius: 5px; padding: 10px; }
+    #messages li { padding: 5px 10px; }
+    #form { display: flex; margin-top: 10px; }
+    #input { flex-grow: 1; padding: 10px; border-radius: 4px; border: none; }
+    button { padding: 10px; border: none; border-radius: 4px; background: #007bff; color: white; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <div id="chat">
+    <h2>Welcome to Chat</h2>
+    <ul id="messages"></ul>
+    <form id="form" action="">
+      <input id="input" autocomplete="off" /><button>Send</button>
+    </form>
+  </div>
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="client.js"></script>
+</body>
+</html>
